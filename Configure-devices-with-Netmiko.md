@@ -89,8 +89,6 @@ jcluser@vMX-addr-1> show configuration | compare rollback 1
 jcluser@vMX-addr-1> show system commit
 0   2019-11-19 17:04:40 UTC by jcluser via cli
     commited from netmiko
-1   2019-11-19 16:44:42 UTC by jcluser via cli
-    commited from netmiko
 
 jcluser@vMX-addr-1> exit
 ```
