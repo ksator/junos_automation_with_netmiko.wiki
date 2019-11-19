@@ -4,7 +4,7 @@ https://github.com/google/textfsm
 ## About NTC TextFSM templates  
 https://github.com/networktocode/ntc-templates  
 
-## Netmiko and TextFSM  
+## Netmiko and NTC TextFSM templates
 
 ### requirements: 
 ```
