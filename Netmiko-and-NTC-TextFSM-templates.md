@@ -24,7 +24,8 @@ juniper_junos_show_version.template
 juniper_screenos_get_route.template
 ```
 Netmiko looks automatically in `~/ntc-template/templates/index` for the ntc-templates `index` file.  
-The ntc-templates `index` file is in this location because I ran the command `pip install ntc_templates` from the virtual env `myvenv` 
+
+The ntc-templates `index` file is in the below location because I ran the command `pip install ntc_templates` from the virtual env `myvenv` 
 ```
 $ more myvenv/lib/python3.6/site-packages/ntc_templates/templates/index
 ```
@@ -36,7 +37,6 @@ $ export NET_TEXTFSM=myvenv/lib/python3.6/site-packages/ntc_templates/templates/
 $ echo $NET_TEXTFSM
 myvenv/lib/python3.6/site-packages/ntc_templates/templates/
 ```
-`sh inte` is a possible abbreviation of `show interfaces`
 ```
 $ more myvenv/lib/python3.6/site-packages/ntc_templates/templates/index | grep juniper
 juniper_junos_show_chassis_cluster_interfaces.template, .*, juniper_junos, sh[[ow]] ch[[assis]] c[[luster]] i[[nterface]]
@@ -48,6 +48,6 @@ juniper_junos_show_ospf_neighbor.template, .*, juniper_junos, sh[[ow]] ospf n[[e
 juniper_junos_show_interfaces.template, .*, juniper_junos, sh[[ow]] inte[[rfaces]]
 juniper_junos_show_version.template, .*, juniper_junos, sh[[ow]] ver[[sion]]
 juniper_screenos_get_route.template, .*, juniper_screenos, get route
-
 ```
+so, `sh inte` is a possible abbreviation of `show interfaces`
 
