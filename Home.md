@@ -1,6 +1,6 @@
 [About Netmiko](About-Netmiko)    
 [Netmiko installation](Netmiko-installation)   
-[Netmiko hello world](Netmiko-hello-world)  
+[Collect commands with Netmiko](Collect-commands-with-Netmiko)
 [Netmiko and NTC TextFSM templates](Netmiko-and-NTC-TextFSM-templates)  
 
 
