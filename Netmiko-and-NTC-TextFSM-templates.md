@@ -52,7 +52,7 @@ juniper_screenos_get_route.template, .*, juniper_screenos, get route
 ```
 so, `sh inte` is a possible abbreviation of `show interfaces`
 
-### demo 
+### demo 1
 ```
 $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
@@ -80,4 +80,14 @@ Type "help", "copyright", "credits" or "license" for more information.
 'Up'
 >>> exit()
 
+```
+### demo 2
+```
+$ python netmiko_and_ntc_textfsm_templates.py
+warning: interface ge-0/0/2 admin state is Enabled but op state is Down
+warning: interface ge-0/0/3 admin state is Enabled but op state is Down
+warning: interface ge-0/0/4 admin state is Enabled but op state is Down
+warning: interface ge-0/0/5 admin state is Enabled but op state is Down
+warning: interface ge-0/0/6 admin state is Enabled but op state is Down
+warning: interface ge-0/0/7 admin state is Enabled but op state is Down
 ```
