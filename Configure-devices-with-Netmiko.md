@@ -92,3 +92,21 @@ jcluser@vMX-addr-1> show system commit
 
 jcluser@vMX-addr-1> exit
 ```
+
+# demo 3
+
+lets run the script [configure_devices.py](https://github.com/ksator/junos_automation_with_netmiko/blob/master/configure_devices.py). 
+- It generates the Junos configuration files from templates and vars
+- It load the generated configuration files on devices using Netmiko
+- It collects BGP states using Netmiko (JSON format)
+- It parses the devices output (JSON format) to validate the state of the BGP sessions  
+ 
+```
+$ python configure_devices.py
+generating and loading configuration
+waiting 15 seconds before validating BGP sessions state
+Device 100.123.1.0
+session with 192.168.1.1+179 is Established
+Device 100.123.1.1
+session with 192.168.1.0+65396 is Established
+```
