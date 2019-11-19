@@ -43,3 +43,54 @@ jcluser@vMX1> exit
 
 Connection to 100.123.1.0 closed.
 ```
+# demo 2
+```
+$ python
+Python 3.6.8 (default, Oct  9 2019, 14:04:01)
+[GCC 5.4.0 20160609] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from netmiko import ConnectHandler
+>>>
+>>> username = 'jcluser'
+>>> password = 'Juniper!1'
+>>>
+>>> vMX1 = {'device_type': 'juniper_junos', 'host': '100.123.1.0', 'username': username, 'password': password}
+>>> vMX2 = {'device_type': 'juniper_junos', 'host': '100.123.1.1', 'username': username, 'password': password}
+>>> all_vMX = [ vMX1, vMX2]
+>>>
+>>> conf = ['set system syslog host 1.2.3.4 port 516', 'set system syslog host 1.2.3.4 any any', 'set system syslog host 1.2.3.4 match "UI_COMMIT_COMPLETED"']
+>>>
+>>> for device in all_vMX:
+...   dev = ConnectHandler(**device)
+...   output = dev.send_config_set(conf)
+...   commit = dev.commit(confirm=False, check=False, comment='commited from netmiko')
+...   dev.disconnect()
+...
+
+>>>
+>>> exit()
+```
+```
+$ ssh jcluser@100.123.1.1
+welcome to this netmiko demo
+Password:
+Last login: Tue Nov 19 17:04:16 2019 from 100.123.35.0
+--- JUNOS 18.3R1.9 Kernel 64-bit  JNPR-11.0-20180816.8630ec5_buil
+
+jcluser@vMX-addr-1> show configuration | compare rollback 1
+[edit system syslog]
++    host 1.2.3.4 {
++        any any;
++        match UI_COMMIT_COMPLETED;
++        port 516;
++    }
+
+
+jcluser@vMX-addr-1> show system commit
+0   2019-11-19 17:04:40 UTC by jcluser via cli
+    commited from netmiko
+1   2019-11-19 16:44:42 UTC by jcluser via cli
+    commited from netmiko
+
+jcluser@vMX-addr-1> exit
+```
