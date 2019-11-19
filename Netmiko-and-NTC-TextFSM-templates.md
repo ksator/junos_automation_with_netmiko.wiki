@@ -37,6 +37,7 @@ $ export NET_TEXTFSM=myvenv/lib/python3.6/site-packages/ntc_templates/templates/
 $ echo $NET_TEXTFSM
 myvenv/lib/python3.6/site-packages/ntc_templates/templates/
 ```
+### commands 
 ```
 $ more myvenv/lib/python3.6/site-packages/ntc_templates/templates/index | grep juniper
 juniper_junos_show_chassis_cluster_interfaces.template, .*, juniper_junos, sh[[ow]] ch[[assis]] c[[luster]] i[[nterface]]
@@ -51,3 +52,32 @@ juniper_screenos_get_route.template, .*, juniper_screenos, get route
 ```
 so, `sh inte` is a possible abbreviation of `show interfaces`
 
+### demo 
+```
+$ python
+Python 3.6.8 (default, Oct  9 2019, 14:04:01)
+[GCC 5.4.0 20160609] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>>
+>>> from netmiko import ConnectHandler
+>>> from pprint import pprint as pp
+>>>
+>>> username = 'jcluser'
+>>> password = 'Juniper!1'
+>>> host = '100.123.1.0'
+>>>
+>>> junos_device = {'device_type': 'juniper_junos', 'host': host, 'username': username, 'password': password}
+>>> dev = ConnectHandler(**junos_device)
+>>>
+>>> interfaces_with_data_structured = dev.send_command("sh inte ge-0/0/0", use_textfsm=True)
+>>>
+>>> type(interfaces_with_data_structured)
+<class 'list'>
+>>>
+>>> interfaces_with_data_structured
+[{'interface': 'ge-0/0/0', 'link_status': 'Up', 'admin_state': 'Enabled', 'hardware_type': 'Ethernet', 'mtu': '1514'}]
+>>> interfaces_with_data_structured[0]['link_status']
+'Up'
+>>> exit()
+
+```
