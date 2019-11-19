@@ -81,7 +81,10 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> exit()
 
 ```
-### demo 2
+### demo 2 
+
+lets run this script [netmiko_and_ntc_textfsm_templates.py](https://github.com/ksator/junos_automation_with_netmiko/blob/master/netmiko_and_ntc_textfsm_templates.py)
+
 ```
 $ python netmiko_and_ntc_textfsm_templates.py
 warning: interface ge-0/0/2 admin state is Enabled but op state is Down
