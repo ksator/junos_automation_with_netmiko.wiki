@@ -8,6 +8,12 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> dev = ConnectHandler(**vMX1)
 >>> dev.is_alive()
 True
+>>> dev.device_type
+'juniper_junos'
+>>> dev.port
+22
+>>> dev.find_prompt()
+'jcluser@vMX1>'
 >>> command_output = dev.send_command("show chassis hardware")
 >>> print (command_output)
 
