@@ -101,6 +101,8 @@ lets run the script [configure_devices.py](https://github.com/ksator/junos_autom
 - It collects BGP states using Netmiko (JSON format)
 - It parses the devices output (JSON format) to validate the state of the BGP sessions  
  
+Note: the 2 devices are directly connected from their interface ge-0/0/0.  
+
 ```
 $ python configure_devices.py
 generating and loading configuration
