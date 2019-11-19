@@ -10,6 +10,7 @@ https://github.com/networktocode/ntc-templates
 ```
 $ pip install ntc_templates
 ```
+I ran the above command from the virtual env: 
 ```
 $ ls myvenv/lib/python3.6/site-packages/ntc_templates/templates/ | grep juniper
 juniper_junos_show_arp_no-resolve.template
@@ -23,7 +24,7 @@ juniper_junos_show_version.template
 juniper_screenos_get_route.template
 ```
 Netmiko looks automatically in `~/ntc-template/templates/index` for the ntc-templates `index` file.  
-I ran `pip install ntc_templates` from the virtual env: 
+The ntc-templates `index` file is in this location because I ran the command `pip install ntc_templates` from the virtual env `myvenv` 
 ```
 $ more myvenv/lib/python3.6/site-packages/ntc_templates/templates/index
 ```
