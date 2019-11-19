@@ -1,3 +1,4 @@
+# demo 1
 ```
 $ python
 Python 3.6.8 (default, Oct  9 2019, 14:04:01)
@@ -32,4 +33,32 @@ FPC 0                                                    Virtual FPC
 >>> dev.is_alive()
 False
 >>> exit()
+```
+
+## demo 2
+
+let's run the script 
+```
+$ python collect_commands.py
+
+```
+```
+$ ls show*
+show chassis hardware.json  show chassis hardware.xml     show system information.txt
+show chassis hardware.txt   show system information.json  show system information.xml
+
+```
+```
+$ more show\ chassis\ hardware.txt
+
+Hardware inventory:
+Item             Version  Part number  Serial number     Description
+Chassis                                VM5DD38DAF50      VMX
+Midplane
+Routing Engine 0                                         RE-VMX
+CB 0                                                     VMX SCB
+FPC 0                                                    Virtual FPC
+  CPU            Rev. 1.0 RIOT-LITE    BUILTIN
+  MIC 0                                                  Virtual
+    PIC 0                 BUILTIN      BUILTIN           Virtual
 ```
