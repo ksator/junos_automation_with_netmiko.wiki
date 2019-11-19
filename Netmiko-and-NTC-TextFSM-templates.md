@@ -10,7 +10,7 @@ https://github.com/networktocode/ntc-templates
 ```
 $ pip install ntc_templates
 ```
-I ran the above command from the virtual env: 
+I ran the above command from the virtual env 
 ```
 $ ls myvenv/lib/python3.6/site-packages/ntc_templates/templates/ | grep juniper
 juniper_junos_show_arp_no-resolve.template
