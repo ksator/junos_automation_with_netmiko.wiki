@@ -1,4 +1,4 @@
-Here's the steps I am using to install Netmiko on Ubuntu 16.04
+Steps I am using to install Netmiko on Ubuntu 16.04:
 
 ## Ubuntu version 
 
