@@ -37,7 +37,7 @@ False
 
 ## demo 2
 
-let's run the script 
+let's run the script [collect_commands.py](https://github.com/ksator/junos_automation_with_netmiko/blob/master/collect_commands.py)  
 ```
 $ python collect_commands.py
 
